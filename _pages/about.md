@@ -13,35 +13,38 @@ My research focuses on **Natural Language Processing (NLP)**, **Information Retr
 
 My curriculum vitae is available [here]({{ site.baseurl }}/files/CV_Hui_HUANG_en.pdf).
 
-[[GitHub](https://github.com/YeloDriver)] [[Hugging Face](https://huggingface.co/datasets/YeloDriver/MDAQA)] [[Email](mailto:shds21@outlook.com)]
+[[Google Scholar](https://scholar.google.com/citations?user=NaQocN8AAAAJ&hl=en)] [[ORCID](https://orcid.org/0009-0006-2132-2035)] [[LinkedIn](https://www.linkedin.com/in/hhuang-1998/)] [[GitHub](https://github.com/YeloDriver)] [[Hugging Face](https://huggingface.co/datasets/YeloDriver/MDAQA)] [[Email](mailto:shds21@outlook.com)]
 
 # Publications
 
-1. **Structure-Aware Quantized Retrieval for Long-Document Question Answering** <br />
+1. **Select Sentences, Not Reasoning Chains: Efficient Evidence Completion via Selective Feedback Retrieval** <br />
+   **Hui Huang**, Haotian Zhu, and Julien Velcin <br />
+   Preprint, arXiv:2612.02064, 2026 <br />
+   [[arXiv](https://arxiv.org/abs/2612.02064)] [[pdf](https://arxiv.org/pdf/2612.02064)]
+
+2. **Structure-Aware Quantized Retrieval for Long-Document Question Answering** <br />
    **Hui Huang**, Julien Velcin, and Yacine Kessaci <br />
    **Findings of ACL 2026**: Findings of the Association for Computational Linguistics: ACL 2026, pp. 4291–4304 <br />
    [[paper](https://aclanthology.org/2026.findings-acl.209/)] [[pdf](https://aclanthology.org/2026.findings-acl.209.pdf)]
 
-2. **Towards Multi-Document Question Answering in Scientific Literature: Pipeline, Dataset, and Evaluation** <br />
+3. **Towards Multi-Document Question Answering in Scientific Literature: Pipeline, Dataset, and Evaluation** <br />
    **Hui Huang**, Julien Velcin, and Yacine Kessaci <br />
    **Findings of EMNLP 2025**: Findings of the Association for Computational Linguistics: EMNLP 2025, pp. 10867–10881 <br />
    [[paper](https://aclanthology.org/2025.findings-emnlp.576/)] [[pdf](https://aclanthology.org/2025.findings-emnlp.576.pdf)] [[code](https://github.com/YeloDriver/MDAQA)] [[dataset](https://huggingface.co/datasets/YeloDriver/MDAQA)]
 
-3. **Approche méthodologique pour la génération de question-réponse portant sur plusieurs documents** <br />
+4. **Approche méthodologique pour la génération de question-réponse portant sur plusieurs documents** <br />
    **Hui Huang**, Julien Velcin, and Yacine Kessaci <br />
    **CORIA 2025**: Actes de la 20e Conférence en Recherche d'Information et Applications (CORIA-TALN 2025) <br />
    [[paper](https://aclanthology.org/2025.jeptalnrecital-coria.3/)]
 
-# Research Projects
+# Academic Service & Activities
 
-* **HQDR: Hierarchical Quantized Document Retriever** (Sep 2025 – Apr 2026) <br />
-  Models long documents as hierarchical graphs and combines pre-trained language model semantics with GNN structural representations via a fixed Token Codebook for self-supervised structural quantization and hybrid semantic–structural scoring. Improved Hit@10 on QASPER by 8.3 and 2.5 percentage points over MPNet and BGE-base, respectively, at ~277 ms total retrieval latency (20% of ColBERT's). Core retrieval technology has been filed for an invention patent application by Worldline.
-
-* **MDA-QA: Multi-Document Scientific QA Benchmark & Pipeline** (Sep 2024 – Apr 2025) <br />
-  Built an automated multi-document QA construction and evaluation pipeline over scientific citation networks using LLM-based generation, single-document answerability verification, and quality filtering (6,804 QA pairs across 4,172 citation communities and 14,698 papers). Delivered the pipeline to business teams as an offline complex-QA evaluation foundation for internal chatbots.
-
-* **Lightweight Supplemental Retrieval for Multi-Hop / Agentic RAG** (Jul 2026 – Present) <br />
-  Ongoing collaborative research on lightweight two-pass selective feedback retrieval over frozen encoders and indexes to improve multi-hop evidence completeness under tight latency budgets (< 42 ms per query across HotpotQA, 2WikiMultiHopQA, and MuSiQue).
+* **Reviewing**
+  * ACL Rolling Review (ARR) Reviewer, 2025, 2026
+* **Conference Volunteering**
+  * Volunteer, Conference on Empirical Methods in Natural Language Processing (EMNLP), 2025
+* **Summer Schools & Honors**
+  * **1st Prize in Hackathon**, 15th European Summer School on Information Retrieval (ESSIR 2024), Amsterdam, The Netherlands, July 2024
 
 # Resources
 
